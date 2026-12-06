@@ -14,4 +14,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://web17.subsidyking.tw/sitemap.xml
+Sitemap: https://web.2ndbrain.tw/sitemap.xml
